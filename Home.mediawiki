@@ -1,0 +1,33 @@
+{| 
+|colspan="2" |<h1>Bienvenue au FNHWiki!!</h1>
+|-
+|colspan="2" |自分なりの国家を創作する「架空国家」。架空国家と一概に言えど、それは幅広いジャンルを内包しています。ＦＮＨは、その中でも「現実世界により準拠した国家（Hitraitation）」の創作活動を応援するために設立されました。ＦＮＨは「Fédération Nationale Hitraitation」の略で、日本語としては「塑史国家連盟」「塑連」という呼称です。管理体制も含め、加盟以外における制限が少なく、柔軟さが特色。現在の加盟国は20カ国（仮加盟はなし）。<br>
+主な活動拠点はtwitter。
+|-
+|rowspan="2" |[[ファイル:FNHMAP World.png|500px|MAP]]<br>
+|<h3>DFNHとは？</h3>
+ＦＮＨによって管理、運営される世界線にあたります。加盟国で独自の世界を構成し、国家運営を行うことが主な活動となります。
+|-
+|<h3> 初めての方へ </h3>
+初めてこのWikiにいらした方、或いは何度か来てみたけどよう分からん
+|}
+*[[Media|メディア作品]]
+{{#css:
+{{#css:
+*h1, h2, h3 {
+  border: 0px solid white ;
+  color:royalblue ;
+  background: black ; 
+  font-family:Harrington; 
+  text-shadow: 0px 0px 0px white,0.5px 0.5px 0px white,1px 1px 0px white,1.5px 1.5px 0px white,2px 2px 0px white,2.5px 2.5px 0px white,3px 3px 0px white;
+}
+* { 
+  letter-spacing: 1px;
+  border: 1px solid royalblue ;
+  font-family:Harrington; 
+  background: black ; 
+  color: white ;
+  box-shadow: 1px 1px 14px #777 !important;
+  border-radius: 10px;
+}
+}}
