@@ -1,1 +1,1 @@
-*[[soshi shimpo]]
+* [[soshi shimpo]]
